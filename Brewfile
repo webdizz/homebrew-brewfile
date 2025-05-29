@@ -28,7 +28,7 @@ brew 'pv'
 brew 'kcat'
 brew 'httpie'
 brew 'hey'
-brew 'terragrunt'
+brew 'terraform'
 brew 'gh'
 brew 'ansible'
 brew 'ffmpeg'
@@ -38,6 +38,7 @@ brew 'k6'
 brew 'azcopy'
 brew 'libpq'
 brew 'cloudflared'
+brew 'podman'
 
 
 # IDEs, software engineering applications
@@ -48,7 +49,6 @@ cask 'temurin'
 cask 'dbeaver-community'
 brew 'mysql-client'
 brew 'vim'
-cask 'launchrocket'
 cask 'intellij-idea'
 brew 'jhipster'
 brew 'travis'
@@ -56,6 +56,7 @@ cask 'postman'
 brew 'dnsmasq'
 brew 'jmeter'
 brew 'iredis'
+cask 'flameshot'
 
 # Raspberry
 cask 'sdformatter'
@@ -70,13 +71,10 @@ brew 'openshift-cli'
 tap 'heroku/brew'
 brew 'heroku'
 cask 'vagrant'
-brew 'vagrant-completion'
-brew 'packer'
-brew 'packer-completion'
 brew 'certbot'
-brew 'terraform'
 brew 'helm'
 brew 'awscli'
+brew 'aws-sam-cli'
 brew 'azure-cli'
 cask 'microsoft-azure-storage-explorer'
 cask 'google-cloud-sdk'
@@ -84,6 +82,8 @@ tap 'azure/functions'
 brew 'azure/functions/azure-functions-core-tools@4'
 brew 'firebase-cli'
 brew 'eksctl'
+brew 'argocd'
+brew 'kustomize'
 tap 'supabase/tap'
 brew 'supabase/tap/supabase'
 
@@ -96,7 +96,6 @@ cask 'drawio'
 
 # Web applications
 cask 'google-chrome'
-cask 'send-to-kindle'
 
 # OSX customisations
 cask 'smcfancontrol'
@@ -106,7 +105,6 @@ cask 'hammerspoon'
 cask 'balenaetcher'
 
 # additional fonts
-tap 'homebrew/cask-fonts'
 cask 'font-inconsolata'
 cask 'font-roboto-slab'
 cask 'font-roboto'
@@ -122,7 +120,6 @@ cask 'microsoft-teams'
 cask 'whatsapp'
 
 # Other
-cask 'kindle'
 mas 'Pixelmator', id: 407963104 
 cask 'djview'
 cask 'cyberduck'
@@ -143,6 +140,7 @@ brew 'erlang'
 brew 'elixir'
 brew 'ctags' # necessary for Python
 brew 'nodenv' # JavaScript toolchain manager
+brew 'nvm'
 brew 'python'
 brew 'clojure'
 
