@@ -27,8 +27,6 @@ brew 'jq'
 brew 'pv'
 brew 'kcat'
 brew 'httpie'
-brew 'hey'
-brew 'terraform'
 brew 'gh'
 brew 'ansible'
 brew 'ffmpeg'
@@ -39,45 +37,41 @@ brew 'azcopy'
 brew 'libpq'
 brew 'cloudflared'
 brew 'podman'
-
+brew 'kubeseal'
+tap 'hashicorp/tap'
+brew 'tfenv'
+brew 'b2-tools'
+brew 'uv'
+brew 'mole'
 
 # IDEs, software engineering applications
 cask 'visual-studio-code'
 cask 'visualvm'
-cask 'wireshark'
+cask 'wireshark-app'
 cask 'temurin'
 cask 'dbeaver-community'
 brew 'mysql-client'
 brew 'vim'
-cask 'intellij-idea'
-brew 'jhipster'
-brew 'travis'
 cask 'postman'
 brew 'dnsmasq'
 brew 'jmeter'
 brew 'iredis'
-cask 'flameshot'
+cask 'xnapper'
 
 # Raspberry
 cask 'sdformatter'
 
 # Cloud related
-cask 'docker'
+cask 'docker-desktop'
 brew 'docker-completion'
-cask 'minishift'
-brew 'minikube'
 brew 'kubernetes-cli'
-brew 'openshift-cli'
-tap 'heroku/brew'
-brew 'heroku'
-cask 'vagrant'
 brew 'certbot'
 brew 'helm'
 brew 'awscli'
 brew 'aws-sam-cli'
 brew 'azure-cli'
 cask 'microsoft-azure-storage-explorer'
-cask 'google-cloud-sdk'
+cask 'gcloud-cli'
 tap 'azure/functions'
 brew 'azure/functions/azure-functions-core-tools@4'
 brew 'firebase-cli'
@@ -113,7 +107,6 @@ cask 'font-roboto-serif'
 # Communication apps
 cask 'viber'
 cask 'slack'
-cask 'skype'
 mas 'mailraider-pro', id: 765096886
 mas 'telegram', id: 747648890
 cask 'microsoft-teams'
@@ -121,9 +114,7 @@ cask 'whatsapp'
 
 # Other
 mas 'Pixelmator', id: 407963104 
-cask 'djview'
 cask 'cyberduck'
-cask 'mpv'
 mas 'simple-mouse-locator', id: 946676425
 mas 'decompressor', id: 1033480833
 mas 'microsoft-remote-desktop-10', id: 1295203466
@@ -142,7 +133,6 @@ brew 'ctags' # necessary for Python
 brew 'nodenv' # JavaScript toolchain manager
 brew 'nvm'
 brew 'python'
-brew 'clojure'
 
 # file sharing apps
 cask 'google-drive'
@@ -151,8 +141,4 @@ cask 'google-drive'
 brew 'llvm'
 brew 'boost'
 brew 'hdf5'
-
-## MS SQL
-tap 'microsoft/mssql-release'
-brew 'msodbcsql18' 
-brew 'mssql-tools18'
+brew 'weasyprint'
