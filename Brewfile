@@ -8,6 +8,15 @@ brew 'watch'
 brew 'ssh-copy-id'
 brew 'mas' # to install apps from AppStore
 brew 'lnav' # log analysis terminal app
+brew 'fzf'     # fuzzy finder for history, files, git branches
+brew 'zoxide'  # smart cd that learns your habits
+brew 'bat'     # syntax-highlighted cat with git integration
+brew 'eza'     # modern ls with git status, tree view, icons
+brew 'git-delta' # beautiful side-by-side git diffs
+brew 'fd'      # fast, intuitive find replacement
+brew 'xh'      # fast modern HTTP client (replaces httpie)
+brew 'glow'    # markdown renderer in terminal
+brew 'atuin'   # synced, searchable SQLite-backed shell history
 brew 'pstree'
 cask 'iterm2'
 brew 'zsh'
@@ -18,7 +27,6 @@ brew 'libjpeg-turbo'
 brew 'zlib'
 brew 'cmake'
 brew 'telnet'
-brew 'midnight-commander'
 brew 'zsh-autosuggestions'
 brew 'p7zip'
 brew 'wakeonlan'
@@ -33,16 +41,16 @@ brew 'ffmpeg'
 brew 'wrk'
 brew 'stripe/stripe-cli/stripe'
 brew 'k6'
-brew 'azcopy'
 brew 'libpq'
 brew 'cloudflared'
 brew 'podman'
+brew 'podman-compose'
 brew 'kubeseal'
 tap 'hashicorp/tap'
-brew 'tfenv'
 brew 'b2-tools'
-brew 'uv'
-brew 'mole'
+brew 'mole' # mac clean up utility
+cask 'ghostty'
+brew 'mise'
 
 # IDEs, software engineering applications
 cask 'visual-studio-code'
@@ -56,19 +64,29 @@ cask 'postman'
 brew 'dnsmasq'
 brew 'jmeter'
 brew 'iredis'
-cask 'xnapper'
+cask 'flameshot'
+
+# Agentic development
+tap 'anomalyco/tap'
+brew 'opencode'
+cask 'claude-code'
+cask 'kiro'
+cask 'kiro-cli'
+brew 'pi-coding-agent'
+tap 'mostlygeek/llama-swap'
+brew 'llama-swap'
+brew 'llama.cpp'
+brew 'rtk'
+cask 'mirai'
 
 # Raspberry
 cask 'sdformatter'
 
 # Cloud related
-cask 'docker-desktop'
-brew 'docker-completion'
 brew 'kubernetes-cli'
 brew 'certbot'
 brew 'helm'
 brew 'awscli'
-brew 'aws-sam-cli'
 brew 'azure-cli'
 cask 'microsoft-azure-storage-explorer'
 cask 'gcloud-cli'
@@ -82,7 +100,6 @@ tap 'supabase/tap'
 brew 'supabase/tap/supabase'
 
 # Architecture apps
-# cask 'archi'
 cask 'xmind'
 brew 'graphviz'
 brew 'adr-tools'
@@ -106,7 +123,6 @@ cask 'font-roboto-serif'
 
 # Communication apps
 cask 'viber'
-cask 'slack'
 mas 'mailraider-pro', id: 765096886
 mas 'telegram', id: 747648890
 cask 'microsoft-teams'
@@ -119,20 +135,16 @@ mas 'simple-mouse-locator', id: 946676425
 mas 'decompressor', id: 1033480833
 mas 'microsoft-remote-desktop-10', id: 1295203466
 mas 'project-viewer-365', id: 742239147
-cask 'stellarium'
 cask 'the-unarchiver'
 
 ## Programming languages
-# Java, Scala is based on sdkman
 brew 'rust'
-cask 'miniconda'
 brew 'go'
 brew 'erlang'
 brew 'elixir'
 brew 'ctags' # necessary for Python
-brew 'nodenv' # JavaScript toolchain manager
-brew 'nvm'
-brew 'python'
+brew 'uv' # Python package manager
+# Node, Java, Python, Terraform versions managed by mise (see ~/.config/mise/config.toml)
 
 # file sharing apps
 cask 'google-drive'
