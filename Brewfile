@@ -51,6 +51,7 @@ brew 'b2-tools'
 brew 'mole' # mac clean up utility
 cask 'ghostty'
 brew 'mise'
+brew 'zoxide'
 
 # IDEs, software engineering applications
 cask 'visual-studio-code'
