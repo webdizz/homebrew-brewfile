@@ -123,7 +123,7 @@ cask 'prisma-access-browser' # Palo Alto secure enterprise browser
 cask 'smcfancontrol' # Mac fan control
 cask 'karabiner-elements' # keyboard remapping
 # manc replaces cpu-led (mas 448189857)
-tap 'webdizz/manc', 'https://github.com/webdizz/manc'
+tap 'webdizz/manc', 'https://github.com/webdizz/manc', trusted: true
 cask 'manc' # per-core CPU load menu bar app
 cask 'hammerspoon' # macOS automation via Lua
 cask 'etcher' # flash OS images to SD/USB
