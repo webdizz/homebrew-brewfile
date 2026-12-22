@@ -117,11 +117,14 @@ cask 'drawio' # diagramming app
 
 # Web applications
 cask 'google-chrome' # web browser
+cask 'prisma-access-browser' # Palo Alto secure enterprise browser
 
 # OSX customisations
 cask 'smcfancontrol' # Mac fan control
 cask 'karabiner-elements' # keyboard remapping
-mas 'cpu-led', id: 448189857 # CPU load indicator in menu bar
+# manc replaces cpu-led (mas 448189857)
+tap 'webdizz/manc', 'https://github.com/webdizz/manc'
+cask 'manc' # per-core CPU load menu bar app
 cask 'hammerspoon' # macOS automation via Lua
 cask 'etcher' # flash OS images to SD/USB
 
@@ -133,15 +136,12 @@ cask 'font-roboto-serif' # font
 
 # Communication apps
 cask 'viber' # messenger
-mas 'mailraider-pro', id: 765096886 # mail client
 mas 'telegram', id: 747648890 # messenger
 cask 'microsoft-teams' # Teams chat/meetings
 cask 'whatsapp' # messenger
 
 # Other
-mas 'Pixelmator', id: 407963104 # image editor
 cask 'cyberduck' # FTP/SFTP/cloud storage client
-mas 'simple-mouse-locator', id: 946676425 # highlight mouse cursor
 mas 'decompressor', id: 1033480833 # archive extractor
 mas 'microsoft-remote-desktop-10', id: 1295203466 # RDP client
 mas 'project-viewer-365', id: 742239147 # MS Project file viewer
