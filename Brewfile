@@ -123,7 +123,7 @@ cask 'smcfancontrol' # Mac fan control
 cask 'karabiner-elements' # keyboard remapping
 mas 'cpu-led', id: 448189857 # CPU load indicator in menu bar
 cask 'hammerspoon' # macOS automation via Lua
-cask 'balenaetcher' # flash OS images to SD/USB
+cask 'etcher' # flash OS images to SD/USB
 
 # additional fonts
 cask 'font-inconsolata' # monospace font
