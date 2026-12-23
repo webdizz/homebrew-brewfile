@@ -70,6 +70,7 @@ brew 'jmeter' # load testing tool
 brew 'iredis' # Redis CLI with autocomplete
 tap 'flameshot-org/flameshot', trusted: true
 cask 'flameshot-org/flameshot/flameshot-org-flameshot' # screenshot tool with annotations
+cask 'annotate' # screen annotation and cursor spotlight
 cask 'tailscale-app' # Tailscale mesh VPN
 
 # Agentic development
