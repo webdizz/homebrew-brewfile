@@ -82,6 +82,7 @@ brew 'llama-swap' # model hot-swapping proxy for llama.cpp servers
 brew 'llama.cpp' # local LLM inference engine
 brew 'rtk' # CLI proxy that cuts LLM token usage of command output
 cask 'mirai' # local/on-device AI app (verify)
+cask 'handy' # offline speech-to-text app (https://github.com/cjpais/Handy)
 tap 'runpod/runpodctl', trusted: true
 brew 'runpodctl' # RunPod GPU cloud CLI
 brew 'herdr' # terminal workspace manager for coding agents (verify)
